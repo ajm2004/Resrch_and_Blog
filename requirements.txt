@@ -1,0 +1,30 @@
+# Core AI and orchestration frameworks
+crewai>=0.28.0
+google-generativeai>=0.7.0
+pydantic>=2.0.0
+pydantic-settings>=2.0.0
+python-dotenv>=1.0.0
+
+# Web search and HTTP capabilities (optional)
+tavily-python>=0.3.0
+serpapi>=0.1.5
+httpx>=0.24.0
+requests>=2.31.0
+
+# Content processing and analysis
+beautifulsoup4>=4.12.0
+textstat>=0.7.0
+sentence-transformers>=2.2.0
+markdown>=3.4.0
+readability>=0.3.1
+
+# Vector storage and similarity (optional for enhanced memory)
+chromadb>=0.4.0
+
+# Development and testing
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+
+# CLI and UI
+rich>=13.0.0
+typer>=0.9.0
